@@ -1,0 +1,89 @@
+A **Jira Triage Assistant** is actually a strong portfolio idea because it solves a real business problem and showcases skills that employers value.
+
+## What it does
+
+The system connects to Jira and:
+
+- Reads incoming tickets
+- Categorizes them automatically
+- Estimates priority
+- Assigns teams/owners
+- Detects duplicates
+- Generates summaries
+- Suggests fixes based on historical tickets
+
+Example:
+
+**Input ticket**
+
+> User cannot login after password reset.
+
+**Output**
+
+- Category: Authentication
+- Priority: High
+- Team: Identity Platform
+- Similar tickets: 14
+- Suggested root cause: Expired token service
+- Generated summary for engineers
+
+---
+## Technologies
+
+Backend:
+
+- Python
+- FastAPI
+- PostgreSQL
+
+AI:
+
+- OpenAI API or local model
+- Embeddings for similarity search
+
+Infrastructure:
+
+- Docker
+- GitHub Actions
+
+Frontend:
+
+- React
+- Next.js
+
+---
+
+## Features that make it stand out
+
+### Basic
+
+- Import tickets
+- Auto-tagging
+- Priority prediction
+
+### Intermediate
+
+- Duplicate detection
+- Semantic search
+- Ticket clustering
+
+### Advanced
+
+- RAG over historical tickets
+- Team assignment prediction
+- SLA risk prediction
+- Root-cause analysis suggestions
+
+---
+
+## Showy features
+
+A dashboard showing:
+
+- Ticket volume by team
+- AI confidence scores
+- Duplicate ticket network graph
+- Resolution time predictions
+- Trend analysis
+
+Managers love dashboards.
